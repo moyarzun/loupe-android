@@ -28,8 +28,10 @@ DerivedData/
 /code/**/.idea/
 /code/**/*.iml
 
-# Local agent scratch (session handoffs, transient notes)
-.claude/
+# Local agent scratch (session handoffs, transient notes).
+# The shared plugin/marketplace config is the one exception and is versioned.
+.claude/*
+!.claude/settings.json
 
 # local signing config (real team id + bundle ids, never published)
 **/Signing.local.xcconfig
